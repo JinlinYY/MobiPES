@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "MobiPES"
+version = "0.1.0"
+description = "Möbius-resolved polarization for many-body water-cluster energies"
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = [
+    "numpy>=1.26,<2",
+    "torch>=2.6,<2.7",
+    "torch-geometric>=2.6,<2.7",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+include = ["mobipes", "mobipes.*"]
+namespaces = false

@@ -1,0 +1,481 @@
+dataset,task,split,model,label_budget_percent,mae_mean_kcal_per_mol,mae_sd_kcal_per_mol,rmse_mean_kcal_per_mol,rmse_sd_kcal_per_mol,r2_mean,r2_sd
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,1,0.3356,0.0304,0.4793,0.0609,0.9841,0.0038
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,5,0.2797,0.0631,0.3841,0.0764,0.9895,0.0042
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,10,0.1895,0.0196,0.2695,0.0220,0.9950,0.0007
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,20,0.1622,0.0137,0.2289,0.0171,0.9964,0.0005
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,40,0.1411,0.0066,0.1956,0.0067,0.9974,0.0001
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,60,0.1321,0.0027,0.1838,0.0043,0.9977,0.0001
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,80,0.1265,0.0054,0.1738,0.0088,0.9979,0.0002
+PhyNEO Water,2B-to-3-mer,standard,MobiPES,100,0.1234,0.0069,0.1706,0.0091,0.9980,0.0002
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),1,0.4852,0.0367,0.7312,0.1241,0.9626,0.0127
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),5,0.3583,0.0134,0.5139,0.0108,0.9819,0.0009
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),10,0.3137,0.0280,0.4526,0.0371,0.9859,0.0022
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),20,0.2654,0.0294,0.3800,0.0522,0.9899,0.0027
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),40,0.2230,0.0127,0.3120,0.0206,0.9933,0.0010
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),60,0.2056,0.0107,0.2857,0.0164,0.9944,0.0007
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),80,0.1925,0.0108,0.2665,0.0202,0.9951,0.0008
+PhyNEO Water,2B-to-3-mer,standard,MobiPES (pair baseline and plain readout),100,0.1811,0.0070,0.2521,0.0099,0.9956,0.0004
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,1,0.6378,0.1558,0.8270,0.1458,0.9832,0.0053
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,5,0.4668,0.0708,0.6131,0.0867,0.9908,0.0025
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,10,0.3704,0.0322,0.4943,0.0434,0.9941,0.0010
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,20,0.3224,0.0104,0.4309,0.0200,0.9955,0.0004
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,40,0.2919,0.0187,0.3907,0.0273,0.9963,0.0005
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,60,0.2771,0.0082,0.3700,0.0133,0.9967,0.0003
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,80,0.2730,0.0096,0.3628,0.0144,0.9968,0.0003
+PhyNEO Water,2B-to-4-mer,standard,MobiPES,100,0.2684,0.0091,0.3553,0.0144,0.9969,0.0003
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),1,0.8145,0.1237,1.1084,0.1610,0.9696,0.0100
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),5,0.6927,0.1823,0.9250,0.2156,0.9783,0.0115
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),10,0.5460,0.0146,0.7397,0.0396,0.9867,0.0012
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),20,0.5113,0.0263,0.6947,0.0568,0.9883,0.0017
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),40,0.4738,0.0254,0.6471,0.0532,0.9898,0.0016
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),60,0.4610,0.0166,0.6202,0.0352,0.9906,0.0012
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),80,0.4474,0.0221,0.6026,0.0292,0.9912,0.0011
+PhyNEO Water,2B-to-4-mer,standard,MobiPES (pair baseline and plain readout),100,0.4367,0.0110,0.5861,0.0202,0.9917,0.0008
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,1,0.7074,0.0310,0.9454,0.0352,0.9729,0.0022
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,5,0.5646,0.0563,0.7576,0.0709,0.9825,0.0034
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,10,0.5040,0.0051,0.6779,0.0129,0.9861,0.0005
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,20,0.4806,0.0113,0.6407,0.0157,0.9876,0.0006
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,40,0.4553,0.0098,0.6105,0.0176,0.9887,0.0006
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,60,0.4479,0.0099,0.6020,0.0173,0.9890,0.0006
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,80,0.4370,0.0056,0.5875,0.0111,0.9895,0.0003
+PhyNEO Water,2B-to-5-mer,standard,MobiPES,100,0.4298,0.0075,0.5779,0.0155,0.9899,0.0005
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),1,1.1056,0.0957,1.5092,0.0814,0.9309,0.0068
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),5,0.9081,0.0599,1.2618,0.0742,0.9516,0.0056
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),10,0.8779,0.0739,1.2169,0.0920,0.9549,0.0070
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),20,0.7720,0.0203,1.0636,0.0303,0.9657,0.0018
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),40,0.7314,0.0135,1.0074,0.0173,0.9692,0.0009
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),60,0.7162,0.0129,0.9874,0.0137,0.9704,0.0005
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),80,0.7030,0.0173,0.9735,0.0180,0.9713,0.0010
+PhyNEO Water,2B-to-5-mer,standard,MobiPES (pair baseline and plain readout),100,0.6894,0.0146,0.9556,0.0100,0.9723,0.0005
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,1,2.7962,0.9207,3.9089,1.7084,0.6098,0.2703
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,5,2.1921,0.5998,3.1912,1.5734,0.7301,0.2421
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,10,2.0490,0.6439,3.0830,1.7233,0.7456,0.2568
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,20,1.6571,0.4392,2.6269,1.2665,0.8190,0.1562
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,40,1.5010,0.3307,2.4869,1.0284,0.8420,0.1077
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,60,1.3575,0.2476,2.2773,1.0524,0.8658,0.1038
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,80,1.4480,0.2050,2.4799,1.0843,0.8440,0.1065
+PhyNEO Water,2B-to-8-mer,standard,MobiPES,100,1.3596,0.3107,2.7034,1.8709,0.7799,0.2790
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),1,3.4263,0.8443,4.7897,1.4963,0.4343,0.2504
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),5,3.0810,0.8472,4.7283,2.4649,0.4013,0.5800
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),10,2.5325,0.4567,3.3919,0.7609,0.7225,0.0829
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),20,2.3172,0.2790,3.1007,0.4976,0.7693,0.0333
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),40,2.1740,0.2701,2.8839,0.4775,0.8005,0.0299
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),60,2.1107,0.2505,2.8150,0.4184,0.8092,0.0286
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),80,2.1169,0.1867,2.8668,0.4095,0.8026,0.0211
+PhyNEO Water,2B-to-8-mer,standard,MobiPES (pair baseline and plain readout),100,2.1334,0.3245,2.9452,0.8668,0.7836,0.1138
+mbGDML Water,2B-to-3B,close_contact,MACE-OFF23 small (final layer),1,0.1807,0.0518,0.3148,0.0428,-0.2200,0.3508
+mbGDML Water,2B-to-3B,close_contact,MACE-OFF23 small (final layer),5,0.1739,0.0372,0.3017,0.0350,-0.1162,0.2740
+mbGDML Water,2B-to-3B,close_contact,MACE-OFF23 small (final layer),20,0.1622,0.0247,0.2977,0.0198,-0.0787,0.1477
+mbGDML Water,2B-to-3B,close_contact,MACE-OFF23 small (final layer),40,0.1551,0.0186,0.2948,0.0156,-0.0568,0.1153
+mbGDML Water,2B-to-3B,close_contact,MobiPES,1,0.1376,0.0457,0.2761,0.0636,0.0362,0.4530
+mbGDML Water,2B-to-3B,close_contact,MobiPES,5,0.1145,0.0250,0.2322,0.0503,0.3212,0.3157
+mbGDML Water,2B-to-3B,close_contact,MobiPES,20,0.0970,0.0079,0.2007,0.0210,0.5072,0.1030
+mbGDML Water,2B-to-3B,close_contact,MobiPES,40,0.0859,0.0056,0.1766,0.0167,0.6190,0.0707
+mbGDML Water,2B-to-3B,close_contact,MobiPES (dimer adapter and plain readout),1,0.1727,0.0323,0.3287,0.0506,-0.3355,0.4115
+mbGDML Water,2B-to-3B,close_contact,MobiPES (dimer adapter and plain readout),5,0.1596,0.0253,0.3002,0.0477,-0.1154,0.3816
+mbGDML Water,2B-to-3B,close_contact,MobiPES (dimer adapter and plain readout),20,0.1467,0.0017,0.2868,0.0070,0.0021,0.0490
+mbGDML Water,2B-to-3B,close_contact,MobiPES (dimer adapter and plain readout),40,0.1434,0.0036,0.2830,0.0087,0.0277,0.0588
+mbGDML Water,2B-to-3B,close_contact,PIP,1,0.2696,0.1365,0.6498,0.4037,-5.7033,8.5861
+mbGDML Water,2B-to-3B,close_contact,PIP,5,0.1898,0.0741,0.3693,0.1905,-1.0071,2.2969
+mbGDML Water,2B-to-3B,close_contact,PIP,20,0.1619,0.0532,0.3985,0.2372,-1.4724,2.9154
+mbGDML Water,2B-to-3B,close_contact,PIP,40,0.1045,0.0167,0.1894,0.0598,0.5300,0.3007
+mbGDML Water,2B-to-3B,close_contact,PaiNN,1,0.1479,0.0054,0.2913,0.0040,-0.0294,0.0286
+mbGDML Water,2B-to-3B,close_contact,PaiNN,5,0.1461,0.0033,0.2892,0.0026,-0.0144,0.0180
+mbGDML Water,2B-to-3B,close_contact,PaiNN,20,0.1444,0.0010,0.2891,0.0015,-0.0142,0.0103
+mbGDML Water,2B-to-3B,close_contact,PaiNN,40,0.1442,0.0015,0.2865,0.0063,0.0036,0.0430
+mbGDML Water,2B-to-3B,close_contact,XGBoost,1,0.1515,0.0044,0.2934,0.0053,-0.0446,0.0378
+mbGDML Water,2B-to-3B,close_contact,XGBoost,5,0.1581,0.0183,0.2938,0.0090,-0.0478,0.0650
+mbGDML Water,2B-to-3B,close_contact,XGBoost,20,0.1500,0.0025,0.2945,0.0047,-0.0524,0.0333
+mbGDML Water,2B-to-3B,close_contact,XGBoost,40,0.1542,0.0154,0.2953,0.0072,-0.0584,0.0521
+mbGDML Water,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),1,0.0722,0.0365,0.1035,0.0554,-8.0620,8.4348
+mbGDML Water,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),5,0.0620,0.0295,0.0841,0.0375,-4.6339,4.2916
+mbGDML Water,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),20,0.0512,0.0107,0.0718,0.0191,-2.7454,2.0936
+mbGDML Water,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),40,0.0469,0.0054,0.0646,0.0096,-1.9238,0.8461
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES,1,0.0500,0.0245,0.0760,0.0415,-3.9225,4.7860
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES,5,0.0282,0.0067,0.0376,0.0073,0.0002,0.3930
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES,20,0.0266,0.0058,0.0353,0.0075,0.1133,0.3766
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES,40,0.0229,0.0025,0.0311,0.0030,0.3318,0.1302
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES (dimer adapter and plain readout),1,0.0723,0.0235,0.0983,0.0287,-6.0922,3.8871
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES (dimer adapter and plain readout),5,0.0511,0.0146,0.0668,0.0167,-2.2201,1.5511
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES (dimer adapter and plain readout),20,0.0459,0.0070,0.0589,0.0086,-1.4259,0.7290
+mbGDML Water,2B-to-3B,distance_imbalanced,MobiPES (dimer adapter and plain readout),40,0.0388,0.0039,0.0517,0.0050,-0.8509,0.3417
+mbGDML Water,2B-to-3B,distance_imbalanced,PIP,1,0.0414,0.0103,0.0584,0.0141,-1.4570,1.1331
+mbGDML Water,2B-to-3B,distance_imbalanced,PIP,5,0.0367,0.0071,0.0522,0.0115,-0.9459,0.8205
+mbGDML Water,2B-to-3B,distance_imbalanced,PIP,20,0.0269,0.0011,0.0381,0.0014,-0.0002,0.0753
+mbGDML Water,2B-to-3B,distance_imbalanced,PIP,40,0.0229,0.0045,0.0326,0.0062,0.2468,0.2805
+mbGDML Water,2B-to-3B,distance_imbalanced,PaiNN,1,0.0408,0.0108,0.0514,0.0101,-0.8758,0.7185
+mbGDML Water,2B-to-3B,distance_imbalanced,PaiNN,5,0.0304,0.0021,0.0410,0.0020,-0.1595,0.1136
+mbGDML Water,2B-to-3B,distance_imbalanced,PaiNN,20,0.0323,0.0089,0.0438,0.0098,-0.3739,0.6763
+mbGDML Water,2B-to-3B,distance_imbalanced,PaiNN,40,0.0361,0.0034,0.0479,0.0048,-0.5881,0.3219
+mbGDML Water,2B-to-3B,distance_imbalanced,XGBoost,1,0.0504,0.0223,0.0631,0.0200,-1.9590,2.0009
+mbGDML Water,2B-to-3B,distance_imbalanced,XGBoost,5,0.0416,0.0117,0.0700,0.0307,-2.8912,3.2997
+mbGDML Water,2B-to-3B,distance_imbalanced,XGBoost,20,0.0297,0.0033,0.0465,0.0149,-0.6088,1.1597
+mbGDML Water,2B-to-3B,distance_imbalanced,XGBoost,40,0.0313,0.0060,0.0521,0.0179,-1.0423,1.3792
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),1,0.0837,0.0361,0.1625,0.0230,-0.4989,0.9589
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),5,0.0648,0.0103,0.1423,0.0130,-0.0437,0.1936
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),10,0.0652,0.0076,0.1388,0.0197,0.0251,0.0773
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),20,0.0640,0.0033,0.1351,0.0196,0.0788,0.0666
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),40,0.0614,0.0036,0.1328,0.0187,0.1097,0.0483
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),60,0.0616,0.0021,0.1315,0.0180,0.1257,0.0421
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),80,0.0615,0.0028,0.1301,0.0184,0.1454,0.0445
+mbGDML Water,2B-to-3B,standard,MACE-OFF23 small (final layer),100,0.0613,0.0023,0.1301,0.0186,0.1455,0.0377
+mbGDML Water,2B-to-3B,standard,MobiPES,1,0.0547,0.0102,0.1287,0.0298,0.1653,0.2416
+mbGDML Water,2B-to-3B,standard,MobiPES,5,0.0410,0.0037,0.0933,0.0163,0.5536,0.1011
+mbGDML Water,2B-to-3B,standard,MobiPES,10,0.0396,0.0033,0.0906,0.0111,0.5769,0.0872
+mbGDML Water,2B-to-3B,standard,MobiPES,20,0.0340,0.0037,0.0873,0.0130,0.6109,0.0734
+mbGDML Water,2B-to-3B,standard,MobiPES,40,0.0313,0.0009,0.0750,0.0062,0.7068,0.0682
+mbGDML Water,2B-to-3B,standard,MobiPES,60,0.0311,0.0026,0.0723,0.0085,0.7294,0.0639
+mbGDML Water,2B-to-3B,standard,MobiPES,80,0.0288,0.0012,0.0705,0.0062,0.7383,0.0752
+mbGDML Water,2B-to-3B,standard,MobiPES,100,0.0312,0.0058,0.0714,0.0102,0.7283,0.1017
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),1,0.0798,0.0140,0.1691,0.0307,-0.4895,0.5433
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),5,0.0615,0.0075,0.1344,0.0146,0.0744,0.1329
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),10,0.0590,0.0036,0.1321,0.0154,0.1131,0.0761
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),20,0.0569,0.0047,0.1293,0.0173,0.1531,0.0693
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),40,0.0551,0.0052,0.1193,0.0133,0.2663,0.1429
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),60,0.0502,0.0028,0.1113,0.0061,0.3526,0.1513
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),80,0.0505,0.0015,0.1131,0.0080,0.3303,0.1607
+mbGDML Water,2B-to-3B,standard,MobiPES (dimer adapter and plain readout),100,0.0506,0.0040,0.1145,0.0078,0.3112,0.1722
+mbGDML Water,2B-to-3B,standard,NequIP,1,0.0638,0.0109,0.1439,0.0217,-0.0420,0.0450
+mbGDML Water,2B-to-3B,standard,NequIP,5,0.0539,0.0042,0.1412,0.0212,-0.0033,0.0069
+mbGDML Water,2B-to-3B,standard,NequIP,20,0.0546,0.0046,0.1407,0.0206,0.0039,0.0126
+mbGDML Water,2B-to-3B,standard,NequIP,40,0.0554,0.0045,0.1384,0.0200,0.0354,0.0310
+mbGDML Water,2B-to-3B,standard,PIP,1,0.0886,0.0206,0.2782,0.0997,-3.1537,2.3201
+mbGDML Water,2B-to-3B,standard,PIP,5,0.0443,0.0041,0.1151,0.0328,0.2030,0.4994
+mbGDML Water,2B-to-3B,standard,PIP,10,0.0352,0.0043,0.0846,0.0162,0.5911,0.2102
+mbGDML Water,2B-to-3B,standard,PIP,20,0.0321,0.0030,0.0717,0.0068,0.7341,0.0563
+mbGDML Water,2B-to-3B,standard,PIP,40,0.0232,0.0023,0.0488,0.0064,0.8781,0.0209
+mbGDML Water,2B-to-3B,standard,PIP,60,0.0198,0.0013,0.0464,0.0092,0.8874,0.0437
+mbGDML Water,2B-to-3B,standard,PIP,80,0.0204,0.0017,0.0413,0.0040,0.9121,0.0153
+mbGDML Water,2B-to-3B,standard,PIP,100,0.0175,0.0016,0.0373,0.0054,0.9298,0.0069
+mbGDML Water,2B-to-3B,standard,PaiNN,1,0.0711,0.0159,0.1477,0.0217,-0.1024,0.1071
+mbGDML Water,2B-to-3B,standard,PaiNN,5,0.0547,0.0021,0.1416,0.0206,-0.0107,0.0155
+mbGDML Water,2B-to-3B,standard,PaiNN,10,0.0560,0.0044,0.1392,0.0190,0.0202,0.0616
+mbGDML Water,2B-to-3B,standard,PaiNN,20,0.0549,0.0043,0.1370,0.0175,0.0459,0.0959
+mbGDML Water,2B-to-3B,standard,PaiNN,40,0.0443,0.0084,0.1028,0.0257,0.4427,0.2687
+mbGDML Water,2B-to-3B,standard,PaiNN,60,0.0357,0.0065,0.0866,0.0195,0.6199,0.1099
+mbGDML Water,2B-to-3B,standard,PaiNN,80,0.0309,0.0019,0.0714,0.0126,0.7429,0.0403
+mbGDML Water,2B-to-3B,standard,PaiNN,100,0.0309,0.0044,0.0704,0.0166,0.7519,0.0642
+mbGDML Water,2B-to-3B,standard,XGBoost,1,0.0628,0.0125,0.1693,0.0371,-0.7020,1.3684
+mbGDML Water,2B-to-3B,standard,XGBoost,5,0.0572,0.0037,0.1564,0.0246,-0.2876,0.4707
+mbGDML Water,2B-to-3B,standard,XGBoost,10,0.0546,0.0037,0.1396,0.0191,0.0153,0.0502
+mbGDML Water,2B-to-3B,standard,XGBoost,20,0.0538,0.0042,0.1415,0.0202,-0.0103,0.0800
+mbGDML Water,2B-to-3B,standard,XGBoost,40,0.0523,0.0042,0.1345,0.0172,0.0835,0.0736
+mbGDML Water,2B-to-3B,standard,XGBoost,60,0.0516,0.0030,0.1296,0.0151,0.1379,0.1391
+mbGDML Water,2B-to-3B,standard,XGBoost,80,0.0513,0.0030,0.1338,0.0203,0.0962,0.0836
+mbGDML Water,2B-to-3B,standard,XGBoost,100,0.0502,0.0036,0.1271,0.0173,0.1820,0.0628
+mbGDML Water,2B-to-3B,standard,mbGDML (energy and forces),1,0.0405,0.0081,0.1085,0.0351,0.3655,0.3647
+mbGDML Water,2B-to-3B,standard,mbGDML (energy and forces),5,0.0184,0.0019,0.0461,0.0123,0.8925,0.0326
+mbGDML Water,2B-to-3B,standard,mbGDML (energy and forces),20,0.0114,0.0011,0.0286,0.0053,0.9575,0.0125
+mbGDML Water,2B-to-3B,standard,mbGDML (energy and forces),40,0.0092,0.0008,0.0220,0.0030,0.9745,0.0067
+mbGDML Water,2B-to-3B,stretched,MACE-OFF23 small (final layer),1,0.0404,0.0245,0.0563,0.0332,-3.7309,4.9708
+mbGDML Water,2B-to-3B,stretched,MACE-OFF23 small (final layer),5,0.0363,0.0136,0.0496,0.0159,-2.1063,1.7711
+mbGDML Water,2B-to-3B,stretched,MACE-OFF23 small (final layer),20,0.0349,0.0070,0.0488,0.0093,-1.8586,1.1676
+mbGDML Water,2B-to-3B,stretched,MACE-OFF23 small (final layer),40,0.0342,0.0051,0.0469,0.0063,-1.6095,0.6879
+mbGDML Water,2B-to-3B,stretched,MobiPES,1,0.0328,0.0127,0.0502,0.0258,-2.5713,4.0209
+mbGDML Water,2B-to-3B,stretched,MobiPES,5,0.0249,0.0076,0.0328,0.0095,-0.3437,0.8697
+mbGDML Water,2B-to-3B,stretched,MobiPES,20,0.0216,0.0024,0.0280,0.0024,0.0794,0.1559
+mbGDML Water,2B-to-3B,stretched,MobiPES,40,0.0225,0.0063,0.0294,0.0075,-0.0604,0.5545
+mbGDML Water,2B-to-3B,stretched,MobiPES (dimer adapter and plain readout),1,0.0549,0.0213,0.0751,0.0372,-6.8823,8.4243
+mbGDML Water,2B-to-3B,stretched,MobiPES (dimer adapter and plain readout),5,0.0433,0.0098,0.0580,0.0152,-3.1386,2.1216
+mbGDML Water,2B-to-3B,stretched,MobiPES (dimer adapter and plain readout),20,0.0331,0.0040,0.0446,0.0034,-1.3333,0.3671
+mbGDML Water,2B-to-3B,stretched,MobiPES (dimer adapter and plain readout),40,0.0337,0.0067,0.0450,0.0077,-1.4166,0.8073
+mbGDML Water,2B-to-3B,stretched,PIP,1,0.0248,0.0031,0.0353,0.0054,-0.4835,0.4745
+mbGDML Water,2B-to-3B,stretched,PIP,5,0.0257,0.0031,0.0373,0.0049,-0.6482,0.4250
+mbGDML Water,2B-to-3B,stretched,PIP,20,0.0192,0.0019,0.0282,0.0025,0.0681,0.1574
+mbGDML Water,2B-to-3B,stretched,PIP,40,0.0149,0.0025,0.0215,0.0038,0.4477,0.1961
+mbGDML Water,2B-to-3B,stretched,PaiNN,1,0.0337,0.0145,0.0431,0.0158,-1.4076,1.8835
+mbGDML Water,2B-to-3B,stretched,PaiNN,5,0.0227,0.0029,0.0313,0.0023,-0.1527,0.1792
+mbGDML Water,2B-to-3B,stretched,PaiNN,20,0.0254,0.0075,0.0337,0.0066,-0.3661,0.5798
+mbGDML Water,2B-to-3B,stretched,PaiNN,40,0.0244,0.0014,0.0338,0.0027,-0.3380,0.2126
+mbGDML Water,2B-to-3B,stretched,XGBoost,1,0.0367,0.0209,0.0680,0.0664,-8.5154,17.2337
+mbGDML Water,2B-to-3B,stretched,XGBoost,5,0.0267,0.0054,0.0502,0.0303,-2.8049,4.8426
+mbGDML Water,2B-to-3B,stretched,XGBoost,20,0.0224,0.0005,0.0351,0.0058,-0.4675,0.5069
+mbGDML Water,2B-to-3B,stretched,XGBoost,40,0.0217,0.0032,0.0388,0.0208,-1.1566,2.5536
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",1,0.0882,0.0191,0.1561,0.0209,-0.2400,0.1618
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",5,0.0647,0.0075,0.1442,0.0167,-0.0575,0.1011
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",10,0.0545,0.0039,0.1305,0.0172,0.1291,0.1404
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",20,0.0517,0.0033,0.1195,0.0173,0.2618,0.1845
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",40,0.0455,0.0053,0.0999,0.0161,0.4544,0.2347
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",60,0.0388,0.0015,0.0842,0.0076,0.6175,0.1390
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",80,0.0371,0.0017,0.0805,0.0053,0.6581,0.0972
+mbGDML Water,3B-only,standard,"EquiformerV2 (last block and MLP, q-AQUA dimer initialization)",100,0.0372,0.0029,0.0790,0.0047,0.6641,0.1182
+q-AQUA,2B-to-3B,close_contact,EquiformerV2,1,0.4492,0.0132,0.6684,0.0310,0.5483,0.0429
+q-AQUA,2B-to-3B,close_contact,EquiformerV2,5,0.3472,0.0102,0.5447,0.0150,0.7003,0.0165
+q-AQUA,2B-to-3B,close_contact,EquiformerV2,20,0.2666,0.0099,0.4662,0.0317,0.7798,0.0299
+q-AQUA,2B-to-3B,close_contact,EquiformerV2,40,0.2121,0.0020,0.4014,0.0132,0.8372,0.0107
+q-AQUA,2B-to-3B,close_contact,MACE-OFF23 small (final layer),1,0.6348,0.0145,0.9382,0.0828,0.1059,0.1576
+q-AQUA,2B-to-3B,close_contact,MACE-OFF23 small (final layer),5,0.6082,0.0190,0.8754,0.0510,0.2244,0.0902
+q-AQUA,2B-to-3B,close_contact,MACE-OFF23 small (final layer),20,0.6034,0.0094,0.8548,0.0163,0.2622,0.0282
+q-AQUA,2B-to-3B,close_contact,MACE-OFF23 small (final layer),40,0.5939,0.0088,0.8378,0.0135,0.2913,0.0228
+q-AQUA,2B-to-3B,close_contact,MobiPES,1,0.2687,0.0124,0.4251,0.0167,0.8174,0.0146
+q-AQUA,2B-to-3B,close_contact,MobiPES,5,0.2176,0.0128,0.3691,0.0314,0.8617,0.0242
+q-AQUA,2B-to-3B,close_contact,MobiPES,20,0.1706,0.0055,0.3090,0.0170,0.9034,0.0107
+q-AQUA,2B-to-3B,close_contact,MobiPES,40,0.1577,0.0048,0.2955,0.0151,0.9117,0.0092
+q-AQUA,2B-to-3B,close_contact,NequIP,1,0.7690,0.0150,1.0067,0.0171,-0.0232,0.0345
+q-AQUA,2B-to-3B,close_contact,NequIP,5,0.6092,0.1301,0.8166,0.1562,0.3071,0.2646
+q-AQUA,2B-to-3B,close_contact,NequIP,20,0.3310,0.0128,0.5319,0.0361,0.7134,0.0388
+q-AQUA,2B-to-3B,close_contact,NequIP,40,0.2574,0.0089,0.4541,0.0565,0.7892,0.0556
+q-AQUA,2B-to-3B,close_contact,PIP,1,0.2623,0.0592,0.8206,0.3664,0.2118,0.6974
+q-AQUA,2B-to-3B,close_contact,PIP,5,0.1950,0.0196,0.6406,0.1341,0.5712,0.1919
+q-AQUA,2B-to-3B,close_contact,PIP,20,0.1372,0.0078,0.4526,0.0778,0.7883,0.0733
+q-AQUA,2B-to-3B,close_contact,PIP,40,0.1152,0.0129,0.3589,0.1134,0.8596,0.0775
+q-AQUA,2B-to-3B,close_contact,PaiNN,1,0.5676,0.2099,0.7765,0.2352,0.3467,0.3821
+q-AQUA,2B-to-3B,close_contact,PaiNN,5,0.2456,0.0301,0.5317,0.1307,0.7009,0.1400
+q-AQUA,2B-to-3B,close_contact,PaiNN,20,0.1458,0.0132,0.3636,0.0889,0.8602,0.0673
+q-AQUA,2B-to-3B,close_contact,PaiNN,40,0.1119,0.0118,0.2914,0.0494,0.9123,0.0295
+q-AQUA,2B-to-3B,close_contact,XGBoost,1,0.6666,0.0412,0.9085,0.0420,0.1655,0.0756
+q-AQUA,2B-to-3B,close_contact,XGBoost,5,0.4817,0.0276,0.7552,0.0661,0.4208,0.1027
+q-AQUA,2B-to-3B,close_contact,XGBoost,20,0.3450,0.0137,0.5616,0.0296,0.6809,0.0335
+q-AQUA,2B-to-3B,close_contact,XGBoost,40,0.3048,0.0118,0.5021,0.0396,0.7442,0.0405
+q-AQUA,2B-to-3B,distance_imbalanced,EquiformerV2,1,0.2314,0.1466,0.3652,0.2502,-3.2075,5.8982
+q-AQUA,2B-to-3B,distance_imbalanced,EquiformerV2,5,0.1116,0.0263,0.1892,0.0301,0.1624,0.2784
+q-AQUA,2B-to-3B,distance_imbalanced,EquiformerV2,20,0.0589,0.0031,0.1043,0.0040,0.7504,0.0192
+q-AQUA,2B-to-3B,distance_imbalanced,EquiformerV2,40,0.0451,0.0026,0.0813,0.0095,0.8467,0.0363
+q-AQUA,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),1,0.1809,0.0088,0.3259,0.0588,-1.4989,0.8957
+q-AQUA,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),5,0.1708,0.0040,0.2637,0.0121,-0.5983,0.1505
+q-AQUA,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),20,0.1658,0.0048,0.2465,0.0108,-0.3961,0.1227
+q-AQUA,2B-to-3B,distance_imbalanced,MACE-OFF23 small (final layer),40,0.1654,0.0027,0.2425,0.0058,-0.3496,0.0649
+q-AQUA,2B-to-3B,distance_imbalanced,MobiPES,1,0.0927,0.0196,0.1348,0.0183,0.5772,0.1155
+q-AQUA,2B-to-3B,distance_imbalanced,MobiPES,5,0.0499,0.0035,0.0889,0.0097,0.8169,0.0409
+q-AQUA,2B-to-3B,distance_imbalanced,MobiPES,20,0.0373,0.0035,0.0714,0.0104,0.8812,0.0357
+q-AQUA,2B-to-3B,distance_imbalanced,MobiPES,40,0.0320,0.0016,0.0589,0.0029,0.9201,0.0080
+q-AQUA,2B-to-3B,distance_imbalanced,NequIP,1,0.2910,0.0532,0.3178,0.0481,-1.3586,0.6971
+q-AQUA,2B-to-3B,distance_imbalanced,NequIP,5,0.2584,0.0826,0.3339,0.0874,-1.6976,1.2907
+q-AQUA,2B-to-3B,distance_imbalanced,NequIP,20,0.1297,0.0395,0.1789,0.0469,0.2259,0.3819
+q-AQUA,2B-to-3B,distance_imbalanced,NequIP,40,0.0832,0.0147,0.1246,0.0207,0.6359,0.1223
+q-AQUA,2B-to-3B,distance_imbalanced,PIP,1,0.0754,0.0159,0.1566,0.0367,0.4127,0.2626
+q-AQUA,2B-to-3B,distance_imbalanced,PIP,5,0.0447,0.0042,0.1397,0.0614,0.4832,0.5004
+q-AQUA,2B-to-3B,distance_imbalanced,PIP,20,0.0317,0.0018,0.0870,0.0289,0.8111,0.1165
+q-AQUA,2B-to-3B,distance_imbalanced,PIP,40,0.0301,0.0017,0.0587,0.0074,0.9200,0.0200
+q-AQUA,2B-to-3B,distance_imbalanced,PaiNN,1,0.3006,0.0775,0.3454,0.0710,-1.8293,1.0234
+q-AQUA,2B-to-3B,distance_imbalanced,PaiNN,5,0.0867,0.0119,0.1305,0.0152,0.6051,0.0909
+q-AQUA,2B-to-3B,distance_imbalanced,PaiNN,20,0.0554,0.0063,0.0906,0.0103,0.8098,0.0437
+q-AQUA,2B-to-3B,distance_imbalanced,PaiNN,40,0.0469,0.0048,0.0748,0.0064,0.8708,0.0217
+q-AQUA,2B-to-3B,distance_imbalanced,XGBoost,1,0.1553,0.0271,0.2414,0.0310,-0.3545,0.3526
+q-AQUA,2B-to-3B,distance_imbalanced,XGBoost,5,0.1280,0.0557,0.1818,0.0447,0.2052,0.4296
+q-AQUA,2B-to-3B,distance_imbalanced,XGBoost,20,0.0739,0.0041,0.1211,0.0040,0.6635,0.0222
+q-AQUA,2B-to-3B,distance_imbalanced,XGBoost,40,0.0621,0.0019,0.1013,0.0041,0.7643,0.0194
+q-AQUA,2B-to-3B,standard,EquiformerV2,1,0.2602,0.0165,0.4537,0.0386,0.5662,0.0622
+q-AQUA,2B-to-3B,standard,EquiformerV2,5,0.1849,0.0106,0.3376,0.0317,0.7597,0.0375
+q-AQUA,2B-to-3B,standard,EquiformerV2,10,0.1522,0.0039,0.2847,0.0262,0.8291,0.0275
+q-AQUA,2B-to-3B,standard,EquiformerV2,20,0.1173,0.0034,0.2399,0.0246,0.8784,0.0224
+q-AQUA,2B-to-3B,standard,EquiformerV2,40,0.0865,0.0034,0.1956,0.0274,0.9188,0.0207
+q-AQUA,2B-to-3B,standard,EquiformerV2,60,0.0746,0.0027,0.1721,0.0208,0.9373,0.0136
+q-AQUA,2B-to-3B,standard,EquiformerV2,80,0.0676,0.0032,0.1575,0.0173,0.9476,0.0101
+q-AQUA,2B-to-3B,standard,EquiformerV2,100,0.0645,0.0035,0.1506,0.0185,0.9520,0.0101
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),1,0.3296,0.0160,0.5558,0.0633,0.3465,0.1375
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),5,0.3103,0.0070,0.4985,0.0256,0.4775,0.0411
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),10,0.3091,0.0077,0.4885,0.0174,0.4986,0.0252
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),20,0.3075,0.0072,0.4815,0.0121,0.5128,0.0180
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),40,0.3051,0.0065,0.4777,0.0112,0.5204,0.0136
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),60,0.3052,0.0055,0.4772,0.0119,0.5215,0.0134
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),80,0.3057,0.0047,0.4764,0.0115,0.5231,0.0133
+q-AQUA,2B-to-3B,standard,MACE-OFF23 small (final layer),100,0.3069,0.0050,0.4764,0.0107,0.5230,0.0126
+q-AQUA,2B-to-3B,standard,MobiPES,1,0.1496,0.0062,0.2813,0.0218,0.8333,0.0219
+q-AQUA,2B-to-3B,standard,MobiPES,5,0.1057,0.0026,0.2134,0.0173,0.9041,0.0131
+q-AQUA,2B-to-3B,standard,MobiPES,10,0.0916,0.0015,0.1881,0.0155,0.9256,0.0098
+q-AQUA,2B-to-3B,standard,MobiPES,20,0.0794,0.0028,0.1744,0.0170,0.9358,0.0105
+q-AQUA,2B-to-3B,standard,MobiPES,40,0.0688,0.0030,0.1525,0.0186,0.9508,0.0102
+q-AQUA,2B-to-3B,standard,MobiPES,60,0.0638,0.0014,0.1454,0.0121,0.9555,0.0059
+q-AQUA,2B-to-3B,standard,MobiPES,80,0.0608,0.0021,0.1383,0.0118,0.9597,0.0055
+q-AQUA,2B-to-3B,standard,MobiPES,100,0.0580,0.0022,0.1335,0.0131,0.9624,0.0061
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),1,0.2619,0.0160,0.4603,0.0393,0.5537,0.0629
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),5,0.1855,0.0066,0.3432,0.0318,0.7516,0.0393
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),10,0.1553,0.0046,0.2928,0.0363,0.8184,0.0412
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),20,0.1189,0.0040,0.2471,0.0275,0.8710,0.0256
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),40,0.0893,0.0028,0.1973,0.0279,0.9173,0.0214
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),60,0.0753,0.0035,0.1756,0.0270,0.9344,0.0184
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),80,0.0661,0.0023,0.1578,0.0205,0.9472,0.0123
+q-AQUA,2B-to-3B,standard,MobiPES (all components off),100,0.0627,0.0021,0.1515,0.0191,0.9514,0.0110
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),1,0.2588,0.0155,0.4534,0.0344,0.5671,0.0545
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),5,0.1858,0.0057,0.3452,0.0346,0.7485,0.0442
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),10,0.1549,0.0040,0.2893,0.0324,0.8229,0.0364
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),20,0.1190,0.0051,0.2448,0.0272,0.8733,0.0249
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),40,0.0899,0.0040,0.1977,0.0271,0.9170,0.0203
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),60,0.0755,0.0035,0.1753,0.0277,0.9345,0.0192
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),80,0.0674,0.0021,0.1583,0.0177,0.9471,0.0106
+q-AQUA,2B-to-3B,standard,MobiPES (dissociation envelope only),100,0.0646,0.0042,0.1522,0.0197,0.9509,0.0116
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),1,0.2050,0.0111,0.3813,0.0325,0.6936,0.0454
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),5,0.1431,0.0066,0.2842,0.0304,0.8293,0.0321
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),10,0.1206,0.0042,0.2453,0.0368,0.8719,0.0358
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),20,0.0954,0.0025,0.2119,0.0260,0.9049,0.0212
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),40,0.0742,0.0028,0.1772,0.0292,0.9330,0.0206
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),60,0.0662,0.0023,0.1641,0.0273,0.9425,0.0179
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),80,0.0602,0.0044,0.1488,0.0200,0.9531,0.0116
+q-AQUA,2B-to-3B,standard,MobiPES (polarization prior only),100,0.0551,0.0038,0.1421,0.0209,0.9571,0.0115
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),1,0.1636,0.0070,0.2961,0.0259,0.8152,0.0282
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),5,0.1108,0.0033,0.2192,0.0208,0.8987,0.0169
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),10,0.0972,0.0017,0.1932,0.0151,0.9214,0.0098
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),20,0.0848,0.0031,0.1773,0.0150,0.9338,0.0092
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),40,0.0730,0.0030,0.1569,0.0180,0.9480,0.0100
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),60,0.0664,0.0015,0.1457,0.0109,0.9553,0.0054
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),80,0.0635,0.0021,0.1397,0.0109,0.9589,0.0050
+q-AQUA,2B-to-3B,standard,MobiPES (polarization state only),100,0.0601,0.0021,0.1365,0.0114,0.9608,0.0052
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),1,0.2023,0.0112,0.3753,0.0300,0.7032,0.0417
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),5,0.1424,0.0065,0.2850,0.0318,0.8283,0.0335
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),10,0.1210,0.0033,0.2468,0.0360,0.8704,0.0352
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),20,0.0954,0.0022,0.2147,0.0291,0.9022,0.0242
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),40,0.0747,0.0034,0.1771,0.0301,0.9330,0.0212
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),60,0.0651,0.0035,0.1641,0.0310,0.9422,0.0205
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),80,0.0581,0.0030,0.1496,0.0212,0.9525,0.0122
+q-AQUA,2B-to-3B,standard,MobiPES (prior and envelope),100,0.0563,0.0048,0.1441,0.0200,0.9559,0.0111
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),1,0.1674,0.0115,0.3056,0.0283,0.8031,0.0311
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),5,0.1107,0.0047,0.2184,0.0211,0.8994,0.0172
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),10,0.0972,0.0023,0.1930,0.0140,0.9217,0.0089
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),20,0.0846,0.0025,0.1774,0.0149,0.9337,0.0092
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),40,0.0727,0.0034,0.1564,0.0196,0.9483,0.0111
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),60,0.0663,0.0016,0.1470,0.0124,0.9545,0.0062
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),80,0.0672,0.0051,0.1418,0.0065,0.9578,0.0026
+q-AQUA,2B-to-3B,standard,MobiPES (state and envelope),100,0.0588,0.0005,0.1342,0.0116,0.9621,0.0052
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),1,0.1504,0.0067,0.2817,0.0222,0.8329,0.0223
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),5,0.1075,0.0024,0.2161,0.0182,0.9016,0.0142
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),10,0.0925,0.0019,0.1892,0.0157,0.9247,0.0100
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),20,0.0797,0.0032,0.1742,0.0161,0.9360,0.0098
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),40,0.0691,0.0030,0.1546,0.0199,0.9494,0.0111
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),60,0.0637,0.0020,0.1452,0.0138,0.9556,0.0069
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),80,0.0610,0.0021,0.1384,0.0113,0.9597,0.0053
+q-AQUA,2B-to-3B,standard,MobiPES (state and prior),100,0.0575,0.0021,0.1349,0.0122,0.9616,0.0056
+q-AQUA,2B-to-3B,standard,NequIP,1,0.4968,0.0196,0.6857,0.0140,0.0119,0.0237
+q-AQUA,2B-to-3B,standard,NequIP,5,0.3312,0.0616,0.4860,0.0723,0.4938,0.1404
+q-AQUA,2B-to-3B,standard,NequIP,20,0.1612,0.0220,0.2737,0.0367,0.8410,0.0374
+q-AQUA,2B-to-3B,standard,NequIP,40,0.1236,0.0142,0.2291,0.0265,0.8889,0.0224
+q-AQUA,2B-to-3B,standard,PIP,1,0.0898,0.0112,0.2925,0.1265,0.7927,0.1728
+q-AQUA,2B-to-3B,standard,PIP,5,0.0545,0.0029,0.1589,0.0319,0.9456,0.0216
+q-AQUA,2B-to-3B,standard,PIP,10,0.0462,0.0012,0.1231,0.0248,0.9669,0.0150
+q-AQUA,2B-to-3B,standard,PIP,20,0.0408,0.0017,0.0976,0.0094,0.9799,0.0035
+q-AQUA,2B-to-3B,standard,PIP,40,0.0368,0.0009,0.0824,0.0059,0.9857,0.0016
+q-AQUA,2B-to-3B,standard,PIP,60,0.0356,0.0006,0.0765,0.0051,0.9877,0.0013
+q-AQUA,2B-to-3B,standard,PIP,80,0.0357,0.0015,0.0741,0.0049,0.9885,0.0012
+q-AQUA,2B-to-3B,standard,PIP,100,0.0337,0.0007,0.0678,0.0041,0.9903,0.0010
+q-AQUA,2B-to-3B,standard,PaiNN,1,0.3607,0.1370,0.5267,0.1708,0.3716,0.3842
+q-AQUA,2B-to-3B,standard,PaiNN,5,0.0946,0.0079,0.1915,0.0217,0.9225,0.0153
+q-AQUA,2B-to-3B,standard,PaiNN,10,0.0683,0.0024,0.1486,0.0165,0.9532,0.0098
+q-AQUA,2B-to-3B,standard,PaiNN,20,0.0503,0.0036,0.1181,0.0157,0.9704,0.0074
+q-AQUA,2B-to-3B,standard,PaiNN,40,0.0371,0.0016,0.0918,0.0126,0.9821,0.0044
+q-AQUA,2B-to-3B,standard,PaiNN,60,0.0311,0.0021,0.0741,0.0080,0.9884,0.0025
+q-AQUA,2B-to-3B,standard,PaiNN,80,0.0267,0.0004,0.0645,0.0082,0.9911,0.0023
+q-AQUA,2B-to-3B,standard,PaiNN,100,0.0266,0.0014,0.0624,0.0063,0.9918,0.0014
+q-AQUA,2B-to-3B,standard,XGBoost,1,0.3599,0.0186,0.5797,0.0363,0.2933,0.0703
+q-AQUA,2B-to-3B,standard,XGBoost,5,0.2185,0.0090,0.3730,0.0233,0.7071,0.0325
+q-AQUA,2B-to-3B,standard,XGBoost,10,0.1780,0.0075,0.3094,0.0139,0.7986,0.0161
+q-AQUA,2B-to-3B,standard,XGBoost,20,0.1499,0.0010,0.2690,0.0131,0.8478,0.0110
+q-AQUA,2B-to-3B,standard,XGBoost,40,0.1280,0.0010,0.2367,0.0106,0.8822,0.0079
+q-AQUA,2B-to-3B,standard,XGBoost,60,0.1186,0.0023,0.2194,0.0110,0.8988,0.0074
+q-AQUA,2B-to-3B,standard,XGBoost,80,0.1119,0.0015,0.2099,0.0132,0.9073,0.0094
+q-AQUA,2B-to-3B,standard,XGBoost,100,0.1073,0.0016,0.2021,0.0099,0.9142,0.0063
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),1,0.2102,0.0102,0.3864,0.0315,0.6855,0.0447
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),5,0.1493,0.0040,0.2894,0.0150,0.8239,0.0137
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),10,0.1271,0.0018,0.2453,0.0137,0.8734,0.0108
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),20,0.1122,0.0013,0.2260,0.0110,0.8926,0.0084
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),40,0.1001,0.0021,0.2122,0.0144,0.9053,0.0101
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),60,0.0917,0.0019,0.1988,0.0121,0.9169,0.0079
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),80,0.0917,0.0061,0.1883,0.0131,0.9254,0.0082
+q-AQUA,2B-to-3B,standard,XGBoost (polarization state),100,0.0854,0.0052,0.1813,0.0152,0.9308,0.0094
+q-AQUA,2B-to-3B,stretched,EquiformerV2,1,0.2327,0.1784,0.3400,0.2976,-13.6139,22.9825
+q-AQUA,2B-to-3B,stretched,EquiformerV2,5,0.0787,0.0119,0.1138,0.0150,-0.0284,0.2635
+q-AQUA,2B-to-3B,stretched,EquiformerV2,20,0.0584,0.0114,0.0867,0.0201,0.3852,0.3001
+q-AQUA,2B-to-3B,stretched,EquiformerV2,40,0.0406,0.0029,0.0593,0.0025,0.7242,0.0226
+q-AQUA,2B-to-3B,stretched,MACE-OFF23 small (final layer),1,0.1596,0.0082,0.2595,0.0310,-4.3395,1.2611
+q-AQUA,2B-to-3B,stretched,MACE-OFF23 small (final layer),5,0.1693,0.0110,0.2412,0.0105,-3.5691,0.3943
+q-AQUA,2B-to-3B,stretched,MACE-OFF23 small (final layer),20,0.1621,0.0027,0.2245,0.0063,-2.9532,0.2214
+q-AQUA,2B-to-3B,stretched,MACE-OFF23 small (final layer),40,0.1614,0.0020,0.2206,0.0037,-2.8159,0.1260
+q-AQUA,2B-to-3B,stretched,MobiPES,1,0.1055,0.0426,0.1369,0.0530,-0.6454,1.2405
+q-AQUA,2B-to-3B,stretched,MobiPES,5,0.0426,0.0068,0.0591,0.0082,0.7218,0.0810
+q-AQUA,2B-to-3B,stretched,MobiPES,20,0.0302,0.0109,0.0438,0.0108,0.8427,0.0786
+q-AQUA,2B-to-3B,stretched,MobiPES,40,0.0255,0.0053,0.0366,0.0053,0.8932,0.0328
+q-AQUA,2B-to-3B,stretched,NequIP,1,0.2852,0.0710,0.2976,0.0698,-6.2459,3.3920
+q-AQUA,2B-to-3B,stretched,NequIP,5,0.2257,0.0905,0.2825,0.0934,-5.8013,3.9476
+q-AQUA,2B-to-3B,stretched,NequIP,20,0.1129,0.0333,0.1479,0.0400,-0.8141,0.9365
+q-AQUA,2B-to-3B,stretched,NequIP,40,0.0786,0.0162,0.1026,0.0164,0.1582,0.2700
+q-AQUA,2B-to-3B,stretched,PIP,1,0.1032,0.0473,0.1804,0.0696,-1.8556,1.8543
+q-AQUA,2B-to-3B,stretched,PIP,5,0.0572,0.0170,0.1401,0.0586,-0.7541,1.6273
+q-AQUA,2B-to-3B,stretched,PIP,20,0.0477,0.0071,0.0935,0.0247,0.2766,0.3775
+q-AQUA,2B-to-3B,stretched,PIP,40,0.0442,0.0155,0.0712,0.0255,0.5624,0.3422
+q-AQUA,2B-to-3B,stretched,PaiNN,1,0.2081,0.1169,0.2380,0.1111,-4.2128,5.3722
+q-AQUA,2B-to-3B,stretched,PaiNN,5,0.1102,0.0510,0.1373,0.0504,-0.6379,1.3094
+q-AQUA,2B-to-3B,stretched,PaiNN,20,0.0552,0.0072,0.0767,0.0071,0.5359,0.0827
+q-AQUA,2B-to-3B,stretched,PaiNN,40,0.0421,0.0053,0.0637,0.0074,0.6782,0.0715
+q-AQUA,2B-to-3B,stretched,XGBoost,1,0.1335,0.0258,0.1873,0.0307,-1.8076,0.9267
+q-AQUA,2B-to-3B,stretched,XGBoost,5,0.0790,0.0087,0.1185,0.0106,-0.1076,0.2023
+q-AQUA,2B-to-3B,stretched,XGBoost,20,0.0554,0.0028,0.0843,0.0046,0.4410,0.0595
+q-AQUA,2B-to-3B,stretched,XGBoost,40,0.0486,0.0013,0.0736,0.0025,0.5749,0.0289
+q-AQUA,2B-to-4B,standard,MobiPES,1,0.0801,0.0252,0.1505,0.0444,0.3375,0.3184
+q-AQUA,2B-to-4B,standard,MobiPES,5,0.0556,0.0134,0.0829,0.0120,0.7931,0.0856
+q-AQUA,2B-to-4B,standard,MobiPES,10,0.0353,0.0021,0.0597,0.0067,0.8984,0.0135
+q-AQUA,2B-to-4B,standard,MobiPES,20,0.0328,0.0020,0.0582,0.0069,0.9033,0.0141
+q-AQUA,2B-to-4B,standard,MobiPES,40,0.0277,0.0022,0.0469,0.0072,0.9371,0.0126
+q-AQUA,2B-to-4B,standard,MobiPES,60,0.0266,0.0022,0.0499,0.0180,0.9260,0.0470
+q-AQUA,2B-to-4B,standard,MobiPES,80,0.0231,0.0018,0.0384,0.0054,0.9578,0.0082
+q-AQUA,2B-to-4B,standard,MobiPES,100,0.0234,0.0025,0.0379,0.0040,0.9572,0.0170
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),1,0.0933,0.0155,0.1762,0.0260,0.1133,0.1735
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),5,0.0642,0.0060,0.1228,0.0176,0.5733,0.0558
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),10,0.0490,0.0052,0.0914,0.0216,0.7583,0.0905
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),20,0.0413,0.0022,0.0776,0.0158,0.8258,0.0564
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),40,0.0368,0.0028,0.0706,0.0195,0.8549,0.0648
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),60,0.0332,0.0018,0.0632,0.0202,0.8823,0.0643
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),80,0.0311,0.0006,0.0520,0.0047,0.9217,0.0176
+q-AQUA,2B-to-4B,standard,MobiPES (all components off),100,0.0305,0.0026,0.0479,0.0040,0.9317,0.0247
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),1,0.4678,0.0164,0.6815,0.0190,0.0240,0.0378
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),5,0.2688,0.0406,0.4395,0.0659,0.5869,0.1232
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),10,0.2102,0.0227,0.3541,0.0380,0.7344,0.0538
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),20,0.1398,0.0061,0.2526,0.0151,0.8657,0.0131
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),40,0.0987,0.0075,0.1975,0.0155,0.9178,0.0113
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),60,0.0818,0.0074,0.1692,0.0140,0.9395,0.0094
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),80,0.0702,0.0060,0.1510,0.0187,0.9517,0.0106
+q-AQUA,3B-only,standard,EquiformerV2 (last block and MLP),100,0.0664,0.0046,0.1423,0.0128,0.9573,0.0065
+q-AQUA,3B-to-4B,standard,MobiPES,1,0.0854,0.0143,0.1477,0.0312,0.3408,0.2978
+q-AQUA,3B-to-4B,standard,MobiPES,5,0.0514,0.0045,0.1051,0.0278,0.6819,0.1360
+q-AQUA,3B-to-4B,standard,MobiPES,10,0.0391,0.0039,0.0763,0.0098,0.8326,0.0355
+q-AQUA,3B-to-4B,standard,MobiPES,20,0.0334,0.0009,0.0726,0.0131,0.8487,0.0451
+q-AQUA,3B-to-4B,standard,MobiPES,40,0.0281,0.0025,0.0605,0.0127,0.8935,0.0419
+q-AQUA,3B-to-4B,standard,MobiPES,60,0.0245,0.0024,0.0525,0.0167,0.9173,0.0455
+q-AQUA,3B-to-4B,standard,MobiPES,80,0.0211,0.0020,0.0441,0.0198,0.9345,0.0648
+q-AQUA,3B-to-4B,standard,MobiPES,100,0.0190,0.0014,0.0342,0.0045,0.9657,0.0100
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),1,0.1349,0.0293,0.2412,0.0625,-0.7251,0.8739
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),5,0.0977,0.0108,0.1867,0.0285,-0.0128,0.2979
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),10,0.0705,0.0068,0.1393,0.0373,0.4163,0.3153
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),20,0.0568,0.0078,0.1213,0.0564,0.5136,0.4820
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),40,0.0457,0.0068,0.1124,0.0690,0.5387,0.5684
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),60,0.0384,0.0061,0.0939,0.0578,0.6792,0.3762
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),80,0.0342,0.0047,0.0836,0.0587,0.7209,0.4073
+q-AQUA,3B-to-4B,standard,MobiPES (all components off),100,0.0309,0.0030,0.0533,0.0094,0.9169,0.0282
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),1,0.1383,0.0317,0.2159,0.0340,-0.3456,0.3842
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),5,0.0951,0.0192,0.1787,0.0425,0.0922,0.2737
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),10,0.0897,0.0187,0.1714,0.0443,0.1602,0.2864
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),20,0.0882,0.0165,0.1700,0.0322,0.1554,0.2543
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),40,0.0546,0.0213,0.1058,0.0430,0.6451,0.3059
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),60,0.0371,0.0029,0.0723,0.0136,0.8486,0.0497
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),80,0.0343,0.0039,0.0625,0.0165,0.8791,0.0707
+q-AQUA,4B-only,standard,EquiformerV2 (trained from scratch),100,0.0322,0.0044,0.0551,0.0098,0.9061,0.0506
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),1,0.0899,0.0024,0.2047,0.0805,-0.2624,0.9312
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),5,0.0737,0.0059,0.1408,0.0410,0.4244,0.2800
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),10,0.0727,0.0063,0.1229,0.0265,0.5693,0.1317
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),20,0.0713,0.0056,0.1270,0.0262,0.5412,0.1241
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),40,0.0704,0.0023,0.1133,0.0117,0.6320,0.0578
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),60,0.0695,0.0025,0.1070,0.0123,0.6725,0.0531
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),80,0.0693,0.0021,0.1075,0.0126,0.6670,0.0690
+q-AQUA,4B-only,standard,MACE-OFF23 small (final layer),100,0.0692,0.0025,0.1038,0.0147,0.6882,0.0810
+q-AQUA,4B-only,standard,PIP,1,0.0650,0.0025,0.1107,0.0103,0.6477,0.0573
+q-AQUA,4B-only,standard,PIP,5,0.0401,0.0049,0.0822,0.0265,0.7953,0.1283
+q-AQUA,4B-only,standard,PIP,10,0.0320,0.0028,0.0684,0.0323,0.8441,0.1581
+q-AQUA,4B-only,standard,PIP,20,0.0262,0.0029,0.0514,0.0223,0.9129,0.0845
+q-AQUA,4B-only,standard,PIP,40,0.0199,0.0017,0.0406,0.0151,0.9483,0.0400
+q-AQUA,4B-only,standard,PIP,60,0.0180,0.0015,0.0360,0.0134,0.9595,0.0296
+q-AQUA,4B-only,standard,PIP,80,0.0162,0.0011,0.0313,0.0138,0.9673,0.0321
+q-AQUA,4B-only,standard,PIP,100,0.0150,0.0012,0.0241,0.0017,0.9833,0.0030
+q-AQUA,4B-only,standard,PaiNN,1,0.1155,0.0122,0.2061,0.0308,-0.2082,0.2360
+q-AQUA,4B-only,standard,PaiNN,5,0.1038,0.0142,0.1940,0.0243,-0.0731,0.1821
+q-AQUA,4B-only,standard,PaiNN,10,0.0945,0.0179,0.1697,0.0439,0.1738,0.2978
+q-AQUA,4B-only,standard,PaiNN,20,0.0759,0.0301,0.1495,0.0652,0.3049,0.4584
+q-AQUA,4B-only,standard,PaiNN,40,0.0343,0.0011,0.0669,0.0191,0.8651,0.0821
+q-AQUA,4B-only,standard,PaiNN,60,0.0284,0.0024,0.0562,0.0166,0.9052,0.0537
+q-AQUA,4B-only,standard,PaiNN,80,0.0253,0.0018,0.0457,0.0115,0.9368,0.0358
+q-AQUA,4B-only,standard,PaiNN,100,0.0248,0.0071,0.0396,0.0107,0.9476,0.0454
+q-AQUA,4B-only,standard,XGBoost,1,0.1022,0.0101,0.1907,0.0202,-0.0348,0.1067
+q-AQUA,4B-only,standard,XGBoost,5,0.0945,0.0120,0.1918,0.0396,-0.0749,0.4252
+q-AQUA,4B-only,standard,XGBoost,10,0.0951,0.0113,0.1737,0.0175,0.1413,0.0785
+q-AQUA,4B-only,standard,XGBoost,20,0.0896,0.0119,0.1682,0.0162,0.1924,0.0895
+q-AQUA,4B-only,standard,XGBoost,40,0.0533,0.0099,0.0993,0.0226,0.7131,0.1118
+q-AQUA,4B-only,standard,XGBoost,60,0.0451,0.0027,0.0820,0.0100,0.8077,0.0321
+q-AQUA,4B-only,standard,XGBoost,80,0.0426,0.0067,0.0771,0.0087,0.8267,0.0450
+q-AQUA,4B-only,standard,XGBoost,100,0.0378,0.0014,0.0686,0.0022,0.8631,0.0280
