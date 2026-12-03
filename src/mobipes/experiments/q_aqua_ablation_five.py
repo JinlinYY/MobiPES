@@ -187,7 +187,7 @@ def main():
     eligible=np.logical_and.reduce([exclude_near(signature(x3[:,s]),checkpoint_seen)
                                     for s in combinations(range(3),2)])
     backbone=make_backbone('cuda').eval()
-    state=torch.load(Path('results/vpm/q_aqua_ablation_101_pretrain.pt'),map_location='cuda',weights_only=True)
+    state=torch.load(Path('results/q_aqua_ablation_101_pretrain.pt'),map_location='cuda',weights_only=True)
     backbone.load_state_dict(state['backbone'])
     with torch.no_grad():
         equiformer=torch.cat([encode(backbone,chunk) for chunk in
@@ -196,7 +196,7 @@ def main():
     stability_check="--stability-check" in sys.argv[1:]
     suffix="_stability" if stability_check else ""
     results,audits=[],[]
-    root=Path('results/vpm')
+    root=Path('results')
     for seed in (101,102,103,104,105):
         rows,audit=run(seed,x2,y2,x3,y3,*signatures,equiformer,distances,eligible,stability_check)
         results.extend(rows)

@@ -15,7 +15,7 @@ from mobipes.polarization import GeometryPolarization, envelope, mobius
 
 
 def main():
-    root = Path('results/vpm')
+    root = Path('results')
     device = 'cuda'
     x2,y2,_,g2 = mbgdml_water(2)
     x3,y3,_,g3 = mbgdml_water(3)

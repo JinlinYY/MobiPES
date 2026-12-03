@@ -19,7 +19,7 @@ from mobipes.experiments.training import fit
 from mobipes.features import hydrogen_bonds
 from mobipes.polarization import GeometryPolarization, envelope, mobius
 
-OUT=Path('results/vpm/figure_reproduction')
+OUT=Path('results/figure_reproduction')
 BLUE,ORANGE,GRAY='#2166A5','#B95720','#48505B'
 TEAL, MINT, GOLD = '#007F71', '#79AFA7', '#CA8A28'
 ENERGY_COLORS = matplotlib.colors.LinearSegmentedColormap.from_list(
@@ -64,7 +64,7 @@ def main():
     x=torch.as_tensor(xx,device='cuda',dtype=torch.float32)
     y=torch.as_tensor(yy,device='cuda',dtype=torch.float32)
     backbone=make_backbone('cuda').eval().requires_grad_(False)
-    backbone.load_state_dict(torch.load('results/vpm/q_aqua_ablation_101_pretrain.pt',map_location='cuda',weights_only=True)['backbone'])
+    backbone.load_state_dict(torch.load('results/q_aqua_ablation_101_pretrain.pt',map_location='cuda',weights_only=True)['backbone'])
     polar=GeometryPolarization().cuda().double().eval().requires_grad_(False)
 
     def features(q):

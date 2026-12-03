@@ -12,7 +12,7 @@ from mobipes.data.datasets import load, mbgdml_water
 from mobipes.data.splits import exclude_near, parent_partition, partition, signature
 from mobipes.experiments.reporting import write_rows
 
-ROOT = Path('results/vpm')
+ROOT = Path('results')
 BUDGETS = (1,5,10,20,40,60,80,100)
 
 

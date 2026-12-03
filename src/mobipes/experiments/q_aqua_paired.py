@@ -15,7 +15,7 @@ from mobipes.polarization import COULOMB_KCAL_ANGSTROM, Polarization, mobius
 def main():
     torch.manual_seed(101)
     device = 'cuda'
-    root = Path('results/vpm')
+    root = Path('results')
     x, y = load('q-aqua', 3)
     train, val, test = partition(x, 101, len(x))
     model = make_backbone(device).eval()

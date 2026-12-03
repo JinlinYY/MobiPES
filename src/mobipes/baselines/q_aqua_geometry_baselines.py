@@ -13,7 +13,7 @@ from mobipes.data.datasets import load
 from mobipes.data.splits import exclude_near, partition, signature
 from mobipes.experiments.reporting import write_rows
 
-ROOT=Path('results/vpm')
+ROOT=Path('results')
 
 
 def main():

@@ -1,11 +1,11 @@
 # Reproducing the MobiPES experiments
 
-Run all commands from the repository root. Prepare the [datasets](datasets.md) and use the seed-101 dimer checkpoint in [`results/vpm/`](../results/vpm/README.md). The main experiment scripts write per-seed CSVs to that directory. Use a separate checkout for a rerun if you want to keep the supplied reference CSVs beside the new outputs.
+Run all commands from the repository root. Prepare the [datasets](datasets.md) and use the seed-101 dimer checkpoint in [`results/`](../results/README.md). The main experiment scripts write per-seed CSVs to that directory. Use a separate checkout for a rerun if you want to keep the supplied reference CSVs beside the new outputs.
 
-To retrain the dimer encoder from the full q-AQUA split, run the command below. It writes `results/vpm/q_aqua_ablation_101_pretrain.pt`, the checkpoint used by the higher-order scripts. The dimer stage selects its best epoch by validation MAE.
+To retrain the dimer encoder from the full q-AQUA split, run the command below. It writes `results/q_aqua_ablation_101_pretrain.pt`, the checkpoint used by the higher-order scripts. The dimer stage selects its best epoch by validation MAE.
 
 ```bash
-python -m mobipes.experiments.pretrain_dimers --dataset q-aqua --device cuda --dimer-only --seeds 101 --epochs 100 --patience 20 --output results/vpm/q_aqua_ablation.csv
+python -m mobipes.experiments.pretrain_dimers --dataset q-aqua --device cuda --dimer-only --seeds 101 --epochs 100 --patience 20 --output results/q_aqua_ablation.csv
 ```
 
 ## Six transfer tasks
@@ -46,7 +46,7 @@ python -m mobipes.analysis.q_aqua_final_factorial
 Use `python -m mobipes.baselines.water_target_baselines MODEL --task TASK` for XGBoost, PIP, PaiNN, frozen MACE-OFF23 small, or NequIP. Replace `MODEL` with `XGBoost`, `PIP`, `PaiNN`, `MACE_OFF23_last`, or `NequIP`, and use `q3` for q-AQUA 3B, `q4` for q-AQUA 4B, or `mb` for mbGDML Water 3B. Table 2 compares the 1%, 5%, 20%, and 40% subsets.
 
 - **EquiformerV2 with a frozen q-AQUA dimer encoder.** Use `python -m mobipes.experiments.q_aqua_ablation_five` for the 1%, 5%, 10%, and 100% three-body budgets and `python -m mobipes.baselines.q_aqua_factorial_baselines` for 20%, 40%, 60%, and 80%.
-- **EquiformerV2 trained with target-order labels.** Run `python -m mobipes.baselines.q_aqua_target_order_only --orders 3 --last-block --output results/vpm/q_aqua_target_order_last_block.csv` to train the last interaction block and readout on 3B. Run `python -m mobipes.baselines.q_aqua_target_order_only --orders 4` to train the full encoder and readout on 4B. These commands initialize the encoder randomly and resume completed rows from the output CSV.
+- **EquiformerV2 trained with target-order labels.** Run `python -m mobipes.baselines.q_aqua_target_order_only --orders 3 --last-block --output results/q_aqua_target_order_last_block.csv` to train the last interaction block and readout on 3B. Run `python -m mobipes.baselines.q_aqua_target_order_only --orders 4` to train the full encoder and readout on 4B. These commands initialize the encoder randomly and resume completed rows from the output CSV.
 - **Official GDML.** Run `python -m mobipes.baselines.mbgdml_official_baseline` for the force-supervised three-body reference on the mbGDML parent-frame split. Move the supplied `water_target_mb_GDML_energy_forces.csv` aside for a fresh run. The runner resumes completed seed/budget pairs from this CSV.
 
 ## Geometry holdouts
@@ -68,4 +68,4 @@ The first three commands produce the matched splits and PIP comparisons. Use `py
 python -m mobipes.analysis.q_aqua_paper_figures
 ```
 
-This retrains the seed-101 q-AQUA trimer readout with the 10% budget and 5–9 Å envelope. It writes the regenerated Figures 3 and 4, polarization-state statistics, dissociation energies and projected path forces, and the representative rotation and separation scans to `results/vpm/figure_reproduction/`. The manuscript figures are available in [`figures/`](../figures). The included rotation reference comes from the q-AQUA fitted potential for filtered trimer index 21319. The independent CCSD(T) label applies to the original configuration at zero rotation and displacement.
+This retrains the seed-101 q-AQUA trimer readout with the 10% budget and 5–9 Å envelope. It writes the regenerated Figures 3 and 4, polarization-state statistics, dissociation energies and projected path forces, and the representative rotation and separation scans to `results/figure_reproduction/`. The manuscript figures are available in [`figures/`](../figures). The included rotation reference comes from the q-AQUA fitted potential for filtered trimer index 21319. The independent CCSD(T) label applies to the original configuration at zero rotation and displacement.

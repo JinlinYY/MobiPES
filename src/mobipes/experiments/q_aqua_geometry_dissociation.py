@@ -16,7 +16,7 @@ from mobipes.encoder import encode, make_backbone
 from mobipes.experiments.q_aqua_paired import fit
 from mobipes.experiments.reporting import write_rows
 
-ROOT=Path('results/vpm')
+ROOT=Path('results')
 SHIFTS=(0,2,4,6,8,12,20,50,100)
 STEP=.01
 

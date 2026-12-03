@@ -37,7 +37,7 @@ Run the polarization tests with `python -m unittest discover -s tests -v`.
 | [`src/mobipes/analysis/`](src/mobipes/analysis) | Figure generation and metric summaries |
 | [`figures/`](figures) | Manuscript Figures 1–4 |
 | [`dataset/`](dataset) | q-AQUA, mbGDML Water, and PhyNEO Water data |
-| [`results/vpm/`](results/vpm/README.md) | Benchmark summary, per-seed results, split audits, and dimer checkpoint |
+| [`results/`](results/README.md) | Benchmark summary, per-seed results, split audits, and dimer checkpoint |
 | [`tests/`](tests) | Polarization, symmetry, force, and dissociation tests |
 
 The [model formulation](docs/method.md) maps the equations to their implementation.

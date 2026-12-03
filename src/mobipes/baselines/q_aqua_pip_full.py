@@ -37,8 +37,8 @@ def main():
     design=np.column_stack((pip,features(x,False),state) if args.mlp else (pip,state))
     residual=y-prior
     rows=[]
-    output=Path("results/vpm/water_target_q3_PIP_full_mlp.csv" if args.mlp
-                else "results/vpm/water_target_q3_PIP_full.csv")
+    output=Path("results/water_target_q3_PIP_full_mlp.csv" if args.mlp
+                else "results/water_target_q3_PIP_full.csv")
     if args.mlp:
         from mobipes.experiments.q_aqua_paired import fit
         device="cuda"

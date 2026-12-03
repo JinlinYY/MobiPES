@@ -35,7 +35,7 @@ def main():
         pooled=torch.cat((local.mean(1),local.max(1).values,local.min(1).values),1).cpu().numpy()
         features=np.concatenate((geometry(x),pooled),axis=1)
         backbone=make_backbone('cuda').eval()
-        state=torch.load(Path('results/vpm/q_aqua_ablation_101_pretrain.pt'),map_location='cuda',weights_only=True)
+        state=torch.load(Path('results/q_aqua_ablation_101_pretrain.pt'),map_location='cuda',weights_only=True)
         backbone.load_state_dict(state['backbone'])
         latent=torch.cat([encode(backbone,b) for b in xyz.split(256)])
         distances=geometry(x)
@@ -69,7 +69,7 @@ def main():
                 rows.append(dict(**common,variant=name,mae=float(np.abs(err).mean()),
                                  rmse=float(np.sqrt(np.mean(err**2))),
                                  r2=float(1-np.sum(err**2)/np.sum((y[test]-y[test].mean())**2))))
-            write_rows(Path('results/vpm/q_aqua_factorial_baselines_middle.csv'),rows)
+            write_rows(Path('results/q_aqua_factorial_baselines_middle.csv'),rows)
             print(seed,percent,[(r['variant'],round(r['r2'],4)) for r in rows[-3:]],flush=True)
         print(seed,flush=True)
 

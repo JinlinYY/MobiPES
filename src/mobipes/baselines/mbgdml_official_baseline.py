@@ -27,7 +27,7 @@ def main():
     data=dict(R=coords,E=y.astype('float64'),F=f.reshape(coords.shape).astype('float64'),
               Z=np.tile([8,1,1],3),name=np.array('mbGDML water 3B'),theory=np.array('MP2/def2-TZVP'))
     model=GDMLTrain(max_processes=1)
-    output=Path('results/vpm/water_target_mb_GDML_energy_forces.csv')
+    output=Path('results/water_target_mb_GDML_energy_forces.csv')
     import csv
     rows=list(csv.DictReader(output.open())) if output.exists() else []
     done={(int(r['seed']),int(r['percent'])) for r in rows}

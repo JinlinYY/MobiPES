@@ -24,7 +24,7 @@ from mobipes.polarization import (
 def main():
     torch.manual_seed(101)
     device = 'cuda'
-    folder = Path('results/vpm')
+    folder = Path('results')
     backbone = make_backbone(device).eval().requires_grad_(False)
     backbone.load_state_dict(torch.load(folder/'q_aqua_ablation_101_pretrain.pt',
                                        map_location=device, weights_only=True)['backbone'])

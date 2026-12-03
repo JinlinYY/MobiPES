@@ -7,7 +7,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 import pandas as pd
 
-ROOT = Path('results/vpm/figure_reproduction')
+ROOT = Path('results/figure_reproduction')
 OUT = ROOT / 'q_aqua_2b_to_3b_examples'
 
 

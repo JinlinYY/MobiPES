@@ -67,7 +67,7 @@ def main():
     parser.add_argument('--orders', type=int, nargs='+', choices=ORDERS, default=ORDERS,
                         help='Target cluster sizes (use 3 4 for the manuscript tasks)')
     orders = tuple(dict.fromkeys(parser.parse_args().orders))
-    root=Path('results/vpm')
+    root=Path('results')
     encoder=make_backbone('cuda').eval().requires_grad_(False)
     encoder.load_state_dict(torch.load(root/'q_aqua_ablation_101_pretrain.pt',
                                        map_location='cuda',weights_only=True)['backbone'])

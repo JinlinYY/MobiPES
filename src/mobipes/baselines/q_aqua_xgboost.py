@@ -35,7 +35,7 @@ def main():
                    r2=1-np.sum(error**2)/np.sum((y[test]-y[test].mean())**2))
         rows.append(row)
         print(row, flush=True)
-    path = Path('results/vpm/q_aqua_xgboost_direct.csv')
+    path = Path('results/q_aqua_xgboost_direct.csv')
     with path.open('w', newline='') as stream:
         writer = csv.DictWriter(stream, fieldnames=list(rows[0]))
         writer.writeheader()

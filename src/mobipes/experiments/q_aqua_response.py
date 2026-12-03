@@ -160,7 +160,7 @@ def main():
     x3,y3=load('q-aqua',3)
     signatures=(signature(x2),signature(x3))
     results,audits=[],[]
-    root=Path('results/vpm')
+    root=Path('results')
     for seed in (101,102,103,104,105):
         rows,audit=run(seed,x2,y2,x3,y3,*signatures)
         results.extend(rows)

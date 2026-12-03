@@ -15,7 +15,7 @@ from mobipes.experiments.reporting import metrics, write_rows
 from mobipes.features import rank_distances
 from mobipes.features import trimer_distances as geometry
 
-ROOT=Path('results/vpm')
+ROOT=Path('results')
 BUDGETS=(1,5,10,20,40,60,80,100)
 
 

@@ -18,7 +18,7 @@ The q-AQUA `4B-only` rows contain the target-order baselines shared by the 2B-to
 | mbGDML Water 2B → 3B | [Test metrics](mbgdml_water_two_to_three.csv) |
 | PhyNEO Water 2B → 3-mer and 2B → 4-mer | [Test metrics by cluster size](phyneo_water_dimer_to_cluster.csv) |
 
-`q_aqua_final_model_factorial_summary.csv` reports the eight combinations of physical components. `water_target_*.csv` and `q_aqua_geometry_*.csv` contain baseline and holdout comparisons. In filenames, `q3` and `q4` identify the two q-AQUA target orders, while `mb` identifies the mbGDML Water parent-frame task. The [reproduction guide](../../docs/reproduction.md) gives the run commands and supervision details.
+`q_aqua_final_model_factorial_summary.csv` reports the eight combinations of physical components. `water_target_*.csv` and `q_aqua_geometry_*.csv` contain baseline and holdout comparisons. In filenames, `q3` and `q4` identify the two q-AQUA target orders, while `mb` identifies the mbGDML Water parent-frame task. The [reproduction guide](../docs/reproduction.md) gives the run commands and supervision details.
 
 ## Dimer encoder
 

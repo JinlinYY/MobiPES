@@ -15,7 +15,7 @@ from mobipes.features import rank_distances
 from mobipes.model import make_energy_readout, predict_energy
 from mobipes.polarization import GeometryPolarization, envelope, mobius
 
-ROOT=Path('results/vpm')
+ROOT=Path('results')
 BUDGETS=(1,5,10,20,40,60,80,100)
 
 

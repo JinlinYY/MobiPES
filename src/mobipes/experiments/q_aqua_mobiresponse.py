@@ -32,7 +32,7 @@ def main():
     parser.add_argument("--shuffle-state",action="store_true")
     args=parser.parse_args()
     suffix=("_bounded" if args.bounded else "")+args.output_suffix
-    root=Path('results/vpm')
+    root=Path('results')
     x2,_=load('q-aqua',2)
     x3,y3=load('q-aqua',3)
     x4,y4=load('q-aqua',4)

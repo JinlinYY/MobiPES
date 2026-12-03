@@ -4,7 +4,7 @@ from collections import Counter
 from pathlib import Path
 from statistics import mean, stdev
 
-ROOT=Path('results/vpm')
+ROOT=Path('results')
 BUDGETS=(1,5,10,20,40,60,80,100)
 
 
