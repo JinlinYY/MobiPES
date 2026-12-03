@@ -40,7 +40,3 @@ Run the polarization tests with `python -m unittest discover -s tests -v`.
 | [`tests/`](tests) | Polarization, symmetry, force, and dissociation tests |
 
 The [model formulation](docs/method.md) maps the equations to their implementation.
-
-## Citation
-
-Please cite *Möbius-Resolved Polarization for Many-Body Potential Energy Surfaces* by Jinlin Ye, Hang Yuan, Hongchang Zhang, Zhizheng Xu, Xin Yang, Minghao Sun, Shuohan Wang, Yang Li, Yu Wang, Lang Jiang, Xinchen Kang, and Wei Zhang. Please also cite the original sources for the datasets used in your work.
