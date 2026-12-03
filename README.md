@@ -13,10 +13,10 @@ $$
 ## Getting started
 
 1. [Install the Python and CUDA dependencies.](docs/installation.md)
-2. [Download and prepare the datasets.](docs/datasets.md)
+2. [Review the included datasets.](docs/datasets.md)
 3. [Run the transfer tasks, baselines, or physical analyses.](docs/reproduction.md)
 
-After preparing q-AQUA, run one trimer experiment with seed 101 and a 1% target label budget from the repository root.
+From the repository root, run one q-AQUA trimer experiment with seed 101 and a 1% target label budget.
 
 ```bash
 python -m mobipes.experiments.q_aqua_trimer --seeds 101 --percentages 1 --output-dir results/quickstart
@@ -36,6 +36,7 @@ Run the polarization tests with `python -m unittest discover -s tests -v`.
 | [`src/mobipes/baselines/`](src/mobipes/baselines) | Reference model training and evaluation |
 | [`src/mobipes/analysis/`](src/mobipes/analysis) | Figure generation and metric summaries |
 | [`figures/`](figures) | Manuscript Figures 1–4 |
+| [`dataset/`](dataset) | q-AQUA, mbGDML Water, and PhyNEO Water data |
 | [`results/vpm/`](results/vpm/README.md) | Benchmark summary, per-seed results, split audits, and dimer checkpoint |
 | [`tests/`](tests) | Polarization, symmetry, force, and dissociation tests |
 

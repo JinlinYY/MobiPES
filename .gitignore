@@ -12,6 +12,26 @@
 /docs/*
 !/docs/*.md
 
+!/dataset/
+/dataset/**
+!/dataset/Mobius_Multilevel/
+!/dataset/Mobius_Multilevel/q-AQUA/
+!/dataset/Mobius_Multilevel/q-AQUA/order_[234].npz
+!/dataset/q-AQUA/
+!/dataset/q-AQUA/LICENSE
+!/dataset/q-AQUA/[234]b_data.xyz.gz
+!/dataset/mbGDML/
+!/dataset/mbGDML/LICENSE
+!/dataset/mbGDML/140h2o.sphere.gfn2.md.500k.prod1.3h2o.cm10.dset.1h2o-dset.npz
+!/dataset/mbGDML/140h2o.sphere.gfn2.md.500k.prod1.3h2o.cm10.dset.2h2o-dset.mb-cm6.npz
+!/dataset/mbGDML/140h2o.sphere.gfn2.md.500k.prod1.3h2o-dset.mb-cm10.npz
+!/dataset/PhyNEO/
+!/dataset/PhyNEO/LICENSE
+!/dataset/PhyNEO/ccsdt_data/
+!/dataset/PhyNEO/ccsdt_data/*/
+!/dataset/PhyNEO/ccsdt_data/*/coord.npy
+!/dataset/PhyNEO/ccsdt_data/*/ene_inter
+
 !/figures/
 /figures/*
 !/figures/figure_1_framework.png

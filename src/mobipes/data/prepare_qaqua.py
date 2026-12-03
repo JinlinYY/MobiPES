@@ -1,5 +1,6 @@
 """Convert the q-AQUA XYZ archive into the water-cluster arrays used by MobiPES."""
 import argparse
+import gzip
 from pathlib import Path
 
 import numpy as np
@@ -14,7 +15,8 @@ def read_order(path, order):
     atom_indices = np.array([(2 * order + i, 2 * i, 2 * i + 1)
                              for i in range(order)], dtype=np.int32)
     coordinates, energies = [], []
-    with path.open(encoding='utf-8') as stream:
+    open_source = gzip.open if path.suffix == '.gz' else open
+    with open_source(path, 'rt', encoding='utf-8') as stream:
         for line in stream:
             if not line.strip():
                 continue
@@ -42,11 +44,16 @@ def read_order(path, order):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('source', type=Path, help='Directory containing 2b_data.xyz, 3b_data.xyz and 4b_data.xyz')
+    parser.add_argument('source', type=Path, help='Directory containing the q-AQUA XYZ files or their gzip archives')
     parser.add_argument('--output-dir', type=Path, default=OUTPUT)
     args = parser.parse_args()
 
-    orders = {order: read_order(args.source / f'{order}b_data.xyz', order) for order in (2, 3, 4)}
+    orders = {}
+    for order in (2, 3, 4):
+        source = args.source / f'{order}b_data.xyz'
+        if not source.is_file():
+            source = source.with_suffix('.xyz.gz')
+        orders[order] = read_order(source, order)
     args.output_dir.mkdir(parents=True, exist_ok=True)
     for order, data in orders.items():
         target = args.output_dir / f'order_{order}.npz'
