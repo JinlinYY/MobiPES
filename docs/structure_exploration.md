@@ -7,7 +7,7 @@ Rank held-out PhyNEO Water trimers and tetramers by predicted full-cluster energ
 Run from the repository root in the environment described in [Installation](installation.md).
 
 ```bash
-python -m mobipes.analysis.structure_exploration screening
+python -m mobipes.analysis.low_energy_screening
 ```
 
 In `results/structure_exploration/`, `screening_predictions.csv` records the cluster size, split seed, method, configuration ID, and predicted and reference energies (kcal/mol). In `screening_metrics.csv`, `fraction` is the reviewed share of the test pool. Recall varies with this fraction. Spearman and Kendall correlations use the full pool, and low-energy MAE uses the reference lowest-energy set.
@@ -27,11 +27,11 @@ export MOBIPES_QAQUA_SCAN="$PWD/scan3"
 On Windows, set the same environment variable to the absolute executable path and make the compiler runtime available on PATH. From the MobiPES repository root, run:
 
 ```bash
-python -m mobipes.analysis.structure_exploration structure
-python -m mobipes.analysis.structure_exploration objective-example
+python -m mobipes.analysis.constrained_relaxation
+python -m mobipes.analysis.constrained_relaxation objective-example
 python -m mobipes.analysis.audit_structure_figures
 ```
 
 In `optimization.csv`, each row represents one starting configuration and one method. Energies are in kcal/mol and force RMS is in kcal/mol/Å. The corresponding row of `optimized_coordinates.npy` stores the nine endpoint Cartesian coordinates in Å. The trajectory and example tables record iteration-level results; `reference_forces.csv` records initial force errors.
 
-To plot both experiments from the supplied results, run `python -m mobipes.analysis.structure_exploration plot`. The manuscript panels are [Figure 5](../figures/figure_5_low_energy_screening.png) and [Figure 6](../figures/figure_6_local_relaxation.png).
+To plot both experiments from the supplied results, run `python -m mobipes.analysis.low_energy_screening plot` for Figure 5 and `python -m mobipes.analysis.constrained_relaxation plot` for Figure 6. The manuscript panels are [Figure 5](../figures/figure_5_low_energy_screening.png) and [Figure 6](../figures/figure_6_local_relaxation.png).

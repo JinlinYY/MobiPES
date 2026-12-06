@@ -3,7 +3,7 @@ import numpy as np
 import pandas as pd
 from scipy.stats import kendalltau, spearmanr
 
-from mobipes.analysis.structure_exploration import (
+from mobipes.analysis.constrained_relaxation import (
     METHODS, OUT, clearance, hydrogen_edge_count, reference,
 )
 from mobipes.data.datasets import load
