@@ -69,3 +69,7 @@ python -m mobipes.analysis.q_aqua_paper_figures
 ```
 
 This retrains the seed-101 q-AQUA trimer readout with the 10% budget and 5–9 Å envelope. It writes the regenerated Figures 3 and 4, polarization-state statistics, dissociation energies and projected path forces, and the representative rotation and separation scans to `results/figure_reproduction/`. The manuscript figures are available in [`figures/`](../figures). The included rotation reference comes from the q-AQUA fitted potential for filtered trimer index 21319. The independent CCSD(T) label applies to the original configuration at zero rotation and displacement.
+
+## Structure exploration
+
+[Screening and local relaxation](structure_exploration.md) describes the protocols, commands and reference potential for Figures 5 and 6.

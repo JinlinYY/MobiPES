@@ -29,3 +29,5 @@ SHA-256 `88a9cfa234963acdccf1b3cd4e11e77dc32c527a14c310f74771b6dd36424308`.
 ## Figure reproduction
 
 `figure_reproduction/` stores inputs and outputs for reproducing manuscript Figures 3 and 4. The rotation reference tabulates the fitted three-body energy at zero displacement. [Reference curve](figure_reproduction/official_reference_curve.csv) · [q-AQUA potential](https://github.com/jmbowma/q-AQUA).
+
+[Structure exploration](structure_exploration/) contains held-out screening predictions, ranking metrics, and paired relaxation trajectories and endpoints for Figures 5 and 6. See the [column and unit guide](../docs/structure_exploration.md).

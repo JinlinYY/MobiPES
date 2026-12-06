@@ -92,3 +92,16 @@
 !/results/figure_reproduction/
 /results/figure_reproduction/*
 !/results/figure_reproduction/official_reference_curve.csv
+
+!/figures/figure_5_low_energy_screening.png
+!/figures/figure_6_local_relaxation.png
+!/src/mobipes/analysis/scan3.f90
+!/results/structure_exploration/
+/results/structure_exploration/*
+!/results/structure_exploration/screening_metrics.csv
+!/results/structure_exploration/screening_predictions.csv
+!/results/structure_exploration/optimization.csv
+!/results/structure_exploration/optimization_paths.csv
+!/results/structure_exploration/optimization_objectives_3211.csv
+!/results/structure_exploration/reference_forces.csv
+!/results/structure_exploration/optimized_coordinates.npy

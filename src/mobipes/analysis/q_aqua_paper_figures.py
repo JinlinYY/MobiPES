@@ -46,8 +46,7 @@ def distance(x):
     return pairs[rows,pick]
 
 
-def main():
-    OUT.mkdir(parents=True,exist_ok=True)
+def fit_trimer_model():
     x2,_=load('q-aqua',2)
     xx,yy=load('q-aqua',3)
     tr,va,te=partition(xx,101,len(xx))
@@ -112,6 +111,12 @@ def main():
         return torch.stack((p,short['direct'],p+short['ungated'],p+envelope(q)*short['full'],
                             envelope(q)*short['full']),dim=1)
 
+    return model, x, yy, te, mu, u, e, prior, predictions, polar, features, physical, heads
+
+
+def main():
+    OUT.mkdir(parents=True,exist_ok=True)
+    model, x, yy, te, mu, u, e, prior, predictions, polar, features, physical, heads = fit_trimer_model()
     xt=x[te]
     response=mu[te].clone().double()
     with torch.no_grad():

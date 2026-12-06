@@ -62,11 +62,7 @@ def fit_dimer(z,y,tr,va,seed):
     return lambda value:adapter((value-mu)/sd),head,best_epoch
 
 
-def main():
-    parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--orders', type=int, nargs='+', choices=ORDERS, default=ORDERS,
-                        help='Target cluster sizes (use 3 4 for the manuscript tasks)')
-    orders = tuple(dict.fromkeys(parser.parse_args().orders))
+def run(orders, budgets=BUDGETS, seeds=range(101, 106), screening=None):
     root=Path('results')
     encoder=make_backbone('cuda').eval().requires_grad_(False)
     encoder.load_state_dict(torch.load(root/'q_aqua_ablation_101_pretrain.pt',
@@ -94,7 +90,7 @@ def main():
             state=torch.cat((values.mean(1),values.max(1).values,values.min(1).values),dim=1)
             distance=descriptors(x)
             gate=envelope(x.double(),8.,12.).float()
-        for seed in range(101,106):
+        for seed in seeds:
             train,val,test=partition(source[order][0],seed,len(x))
             train=train[exclude_near(sig[order][train],sig[order][np.r_[val,test]])]
             val=val[exclude_near(sig[order][val],sig[order][test])]
@@ -109,13 +105,23 @@ def main():
                 pair_energy=head(adapter(pairs)).squeeze(-1).sum(1)
                 latent=adapter(z)
                 dimer_mae=float((head(adapter(z2[te2])).flatten()-energy[2][te2]).abs().mean())
-            for percent in BUDGETS:
+            for percent in budgets:
                 budget=round(len(train)*percent/100)
                 va=val[:max(1,budget//5)]
                 tr=train[:budget-len(va)]
                 if len(tr)<2:
                     continue
-                for variant in ('off','full'):
+                if screening is not None:
+                    direct = (z - z[tr].mean(0)) / z[tr].std(0).clamp_min(1e-5)
+                    zeros = torch.zeros_like(pair_energy)
+                    pred, _, _ = fit(direct, None, zeros, torch.ones_like(gate),
+                                     energy[order], tr, va, test, seed, 'state')
+                    screening(order, seed, percent, test, energy[order][test], {
+                        'Pairwise': pair_energy[test],
+                        'Pairwise + polarization': (pair_energy + physical)[test],
+                        'Direct EquiformerV2 readout': pred,
+                    })
+                for variant in (('full',) if screening is not None else ('off','full')):
                     enabled=variant=='full'
                     features=torch.cat((latent,distance,state if enabled else torch.zeros_like(state)),1)
                     features=(features-features[tr].mean(0))/features[tr].std(0).clamp_min(1e-5)
@@ -126,8 +132,13 @@ def main():
                                      validation=len(va),test=len(test),dimer_purged=purged,
                                      dimer_best_epoch=best_epoch,dimer_test_mae=dimer_mae,
                                      **metrics(pred,energy[order][test]),**info))
-                write_rows(root/'phyneo_water_dimer_to_cluster.csv',rows)
+                    if screening is not None:
+                        screening(order, seed, percent, test, energy[order][test], {'MobiPES': pred})
+                if screening is None:
+                    write_rows(root/'phyneo_water_dimer_to_cluster.csv',rows)
             print(order,seed,len(test),flush=True)
+    if screening is not None:
+        return
     summary=[]
     for order in orders:
         for budget in BUDGETS:
@@ -140,6 +151,13 @@ def main():
                     stat[key+'_mean'],stat[key+'_sd']=mean(score),stdev(score)
                 summary.append(stat)
     write_rows(root/'phyneo_water_dimer_to_cluster_summary.csv',summary)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--orders', type=int, nargs='+', choices=ORDERS, default=ORDERS,
+                        help='Target cluster sizes (use 3 4 for the manuscript tasks)')
+    run(tuple(dict.fromkeys(parser.parse_args().orders)))
 
 
 if __name__=='__main__':
