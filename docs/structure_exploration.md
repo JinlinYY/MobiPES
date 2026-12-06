@@ -34,4 +34,11 @@ python -m mobipes.analysis.audit_structure_figures
 
 In `optimization.csv`, each row represents one starting configuration and one method. Energies are in kcal/mol and force RMS is in kcal/mol/Å. The corresponding row of `optimized_coordinates.npy` stores the nine endpoint Cartesian coordinates in Å. The trajectory and example tables record iteration-level results; `reference_forces.csv` records initial force errors.
 
-To plot both experiments from the supplied results, run `python -m mobipes.analysis.low_energy_screening plot` for Figure 5 and `python -m mobipes.analysis.constrained_relaxation plot` for Figure 6. The manuscript panels are [Figure 5](../figures/figure_5_low_energy_screening.png) and [Figure 6](../figures/figure_6_local_relaxation.png).
+## Reproducing the figures
+
+Run each plotting command from the repository root to regenerate its figure from the supplied results.
+
+| Figure | Plotting command | Published files |
+| --- | --- | --- |
+| 5. Low-energy configuration screening | `python -m mobipes.analysis.low_energy_screening plot` | [PNG](../figures/figure_5_low_energy_screening.png) · [SVG](../figures/figure_5_low_energy_screening.svg) · [PDF](../figures/figure_5_low_energy_screening.pdf) |
+| 6. Constrained local geometry relaxation | `python -m mobipes.analysis.constrained_relaxation plot` | [PNG](../figures/figure_6_local_relaxation.png) · [SVG](../figures/figure_6_local_relaxation.svg) · [PDF](../figures/figure_6_local_relaxation.pdf) |
