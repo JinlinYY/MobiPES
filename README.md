@@ -8,7 +8,7 @@ $$
 \widehat{E}_{\mathrm{3B}}(\mathbf{R}) = \Delta_3 P(\mathbf{R}) + C_3(\mathbf{R}) f_\theta(\mathbf{z}(\mathbf{R})).
 $$
 
-[Figure 1. MobiPES framework](figures/figure_1_framework.png)
+![Figure 1. MobiPES framework](figures/figure_1_framework.png)
 
 ## Getting started
 
