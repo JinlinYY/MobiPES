@@ -93,8 +93,8 @@
 /results/figure_reproduction/*
 !/results/figure_reproduction/official_reference_curve.csv
 
-!/figures/figure_5_low_energy_screening.png
-!/figures/figure_6_local_relaxation.png
+!/figures/figure_5_low_energy_screening.*
+!/figures/figure_6_local_relaxation.*
 !/src/mobipes/analysis/scan3.f90
 !/results/structure_exploration/
 /results/structure_exploration/*

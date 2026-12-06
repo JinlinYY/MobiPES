@@ -469,7 +469,7 @@ def plot():
                         fontsize=9.9, weight="bold", va="bottom")
     for artist in relaxation_fig.findobj(Text):
         artist.set_fontsize(10.5)
-    for suffix in ("pdf", "png"):
+    for suffix in ("pdf", "png", "svg"):
         relaxation_fig.savefig(OUT / f"figure6_combined.{suffix}", dpi=360,
                                bbox_inches="tight", pad_inches=.10)
 

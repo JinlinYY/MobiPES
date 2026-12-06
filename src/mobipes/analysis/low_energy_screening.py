@@ -201,7 +201,7 @@ def plot():
                           color=colors[method], weight="bold" if value == best[key] else "normal")
     for artist in screening_fig.findobj(Text):
         artist.set_fontsize(artist.get_fontsize()*1.10)
-    for suffix in ("pdf", "png"):
+    for suffix in ("pdf", "png", "svg"):
         screening_fig.savefig(OUT / f"figure5_screening.{suffix}", dpi=360 if suffix == "png" else None,
                               bbox_inches="tight", pad_inches=.08)
 
